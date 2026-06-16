@@ -1,0 +1,22 @@
+{
+    "Muhammad": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0
+    },
+    "Waiz": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0
+    },
+    "Player 1": {
+        "wins": 4,
+        "losses": 0,
+        "draws": 1
+    },
+    "Player 2": {
+        "wins": 0,
+        "losses": 4,
+        "draws": 1
+    }
+}
